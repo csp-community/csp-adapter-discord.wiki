@@ -2,14 +2,14 @@
 
 ## Table of Contents
 
-- [Table of Contents](#table-of-contents)
-- [Make commands](#make-commands)
-- [Prerequisites](#prerequisites)
-- [Clone](#clone)
-- [Install Python dependencies](#install-python-dependencies)
-- [Build](#build)
-- [Lint and Autoformat](#lint-and-autoformat)
-- [Testing](#testing)
+*   [Table of Contents](#table-of-contents)
+*   [Make commands](#make-commands)
+*   [Prerequisites](#prerequisites)
+*   [Clone](#clone)
+*   [Install Python dependencies](#install-python-dependencies)
+*   [Build](#build)
+*   [Lint and Autoformat](#lint-and-autoformat)
+*   [Testing](#testing)
 
 ## Make commands
 

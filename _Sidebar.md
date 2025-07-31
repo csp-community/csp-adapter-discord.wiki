@@ -10,13 +10,13 @@ Notes for editors:
 
 **Get Started**
 
-- [Installation](Installation)
-- [Setup](Setup)
-- [API Reference](API-Reference)
-- [Examples](Examples)
+*   [Installation](Installation)
+*   [Setup](Setup)
+*   [API Reference](API-Reference)
+*   [Examples](Examples)
 
 **Developer Guide**
 
-- [Contributing](Contribute)
-- [Development Setup](Local-Development-Setup)
-- [Build from Source](Build-from-Source)
+*   [Contributing](Contribute)
+*   [Development Setup](Local-Development-Setup)
+*   [Build from Source](Build-from-Source)

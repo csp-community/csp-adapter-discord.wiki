@@ -1,6 +1,6 @@
 This guide will help you setup a new Discord application.
 
-> [!TIP]
+> \[!TIP]
 > Find relevant docs with GitHub’s search function, use `repo:csp-community/csp-adapter-discord type:wiki <search terms>` to search the documentation Wiki Pages.
 
 # Discord Configuration
@@ -20,12 +20,12 @@ In the `OAuth2 URL Generator` panel, check `messages.read` in the center column 
 
 Then in the `BOT PERMISSIONS` checkbox list that appears, check the following items:
 
-- `View Channels`
-- `Send Messages`
-- `Send Messages in Threads`
-- `Attach Files`
-- `Mention Everyone`
-- `Add Reactions`
+*   `View Channels`
+*   `Send Messages`
+*   `Send Messages in Threads`
+*   `Attach Files`
+*   `Mention Everyone`
+*   `Add Reactions`
 
 Copy and past the `GENERATED URL` link that is generated to install the bot in your channel.
 

@@ -1,12 +1,12 @@
 ## Table of Contents
 
-- [Table of Contents](#table-of-contents)
-- [Step 1: Build from Source](#step-1-build-from-source)
-- [Step 2: Configuring Git and GitHub for Development](#step-2-configuring-git-and-github-for-development)
-  - [Create your fork](#create-your-fork)
-  - [Configure remotes](#configure-remotes)
-  - [Authenticating with GitHub](#authenticating-with-github)
-- [Guidelines](#guidelines)
+*   [Table of Contents](#table-of-contents)
+*   [Step 1: Build from Source](#step-1-build-from-source)
+*   [Step 2: Configuring Git and GitHub for Development](#step-2-configuring-git-and-github-for-development)
+    *   [Create your fork](#create-your-fork)
+    *   [Configure remotes](#configure-remotes)
+    *   [Authenticating with GitHub](#authenticating-with-github)
+*   [Guidelines](#guidelines)
 
 ## Step 1: Build from Source
 

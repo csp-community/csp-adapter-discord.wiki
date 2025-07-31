@@ -2,7 +2,7 @@
 
 `DiscordAdapterConfig` requires:
 
-- `token`: Discord Bot Token
+*   `token`: Discord Bot Token
 
 See [Setup](Setup) for more information.
 
@@ -11,10 +11,10 @@ See [Setup](Setup) for more information.
 `DiscordAdapterManager` takes a single argument `config`, an instance of `DiscordAdapterConfig`.
 It provides two methods:
 
-- `subscribe() -> ts[[DiscordMessage]]`: Subscribe to messages (`DiscordMessage`) from channels in which the Bot is present, and DMs
-- `publish(ts[DiscordMessage])`: Publish messages (`DiscordMessage`)
+*   `subscribe() -> ts[[DiscordMessage]]`: Subscribe to messages (`DiscordMessage`) from channels in which the Bot is present, and DMs
+*   `publish(ts[DiscordMessage])`: Publish messages (`DiscordMessage`)
 
-> [!NOTE]
+> \[!NOTE]
 >
 > `subscribe` returns a list of `DiscordMessage`, but `publish` takes an individual `DiscordMessage`.
 > This is for API symmetry with the [csp-adapter-symphony](https://github.com/point72/csp-adapter-symphony).
